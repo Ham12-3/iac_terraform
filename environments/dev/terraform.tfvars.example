@@ -1,0 +1,9 @@
+# Copy this file to terraform.tfvars and fill in your values
+# DO NOT commit terraform.tfvars to version control
+
+aws_region    = "eu-west-2"
+project_name  = "iac-terraform"
+vpc_cidr      = "10.0.0.0/16"
+database_name = "appdb"
+db_username   = "postgres"
+db_password   = "CHANGE_ME_TO_A_SECURE_PASSWORD"
